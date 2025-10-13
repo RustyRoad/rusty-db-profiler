@@ -1,0 +1,14 @@
+# RustyRoad Configuration File
+# PostgreSQL Live Query Monitor Configuration
+# Place this file next to the executable
+
+[rustyroad_project]
+name = "RustyRoad"
+
+[database]
+database_name = "rustyroad"
+database_user = "postgres"
+database_password = "password"
+database_host = "localhost"
+database_port = "5432"
+database_type = "postgresql"
